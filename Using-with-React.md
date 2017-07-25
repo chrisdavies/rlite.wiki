@@ -1,5 +1,6 @@
 Rlite wasn't designed with React in mind, but that said, it can be made to play nice. Here's a sample file used in one of my projects (which uses Redux):
 
+```javascript
     // react-rlite.js
     'use strict'
 
@@ -55,11 +56,13 @@ Rlite wasn't designed with React in mind, but that said, it can be made to play 
         }
       }
     }
+```
 
 ## Usage
 
 Given that definition of `react-rlite`, it can be used like this:
 
+```javascript
     // Import some components that you've written
     import Home from './home'
     import NewUser from './new-user'
@@ -101,3 +104,4 @@ Given that definition of `react-rlite`, it can be used like this:
          .then(user => dispatch({ TYPE: 'EDIT_USER', user }))
     }
 
+```
